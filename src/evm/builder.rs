@@ -547,3 +547,6 @@ where
 
 #[cfg(feature = "foundry-fork")]
 pub mod fork_db;
+
+#[cfg(feature = "foundry-fork")]
+pub mod forkdb_noprovider;

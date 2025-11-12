@@ -80,3 +80,9 @@ pub use foundry_fork_db;
     any(feature = "default", feature = "rustls-tls")
 ))]
 pub use evm::builder::fork_db::*;
+
+#[cfg(all(
+    feature = "foundry-fork",
+    any(feature = "default", feature = "rustls-tls")
+))]
+pub use evm::builder::forkdb_noprovider;
